@@ -1,0 +1,8 @@
+venv/
+.DS_Store
+scaler.pkl
+*.csv
+*.pkl
+*.h5
+
+!kaggle_datasets/*.csv
