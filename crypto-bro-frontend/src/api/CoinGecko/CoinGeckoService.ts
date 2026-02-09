@@ -1,10 +1,11 @@
 import axios from "axios";
-import { env } from "process";
 import type { CoinMarketListItem } from "./types";
 
 interface CoinGeckoService {
   getCoinsList: () => Promise<CoinMarketListItem[]>;
 }
+
+const env = import.meta.env;
 
 const getCoinGeckoService = (): CoinGeckoService => {
   const service = axios.create({

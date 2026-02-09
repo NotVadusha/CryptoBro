@@ -1,5 +1,6 @@
 import axios from "axios";
-import { env } from "process";
+
+const env = import.meta.env;
 
 export const cryptoBroBackendService = axios.create({
   baseURL: env.VITE_CRYPTO_BRO_BACKEND_URL,
